@@ -1,0 +1,11 @@
+Performance Calculation:
+Range: 9595.0 miles
+Endurance: 174.45454545454547 hours
+Total Weight: 377.0 pounds
+Center of Gravity: 1.2652519893899203 feet
+Lift: 10260802632960.0 Newtons
+Drag: 2043568945440.0 Newtons
+Weight: 1452.0 Newtons
+Acceleration: -46444748792.25 m/s^2
+Velocity: -1532676676810.25 m/s
+Distance: -50578330334738.25 meters
