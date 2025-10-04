@@ -2,6 +2,7 @@
 
 import matplotlib.pyplot as plt
 
+"""
 # --- Pre-defined variable values ---
 fuel_capacity = 1000  # gallons
 fuel_consumption_rate = 50  # gallons per hour
@@ -21,7 +22,34 @@ thrust = 6000  # thrust in N
 drag = 5000  # drag in N
 velocity = 50  # initial velocity in m/s
 acceleration = 2  # acceleration in m/s^2
-time = 10  # time in seconds
+time = 10  # time in seconds """
+
+# User Input Section
+fuel_capacity = float(input("Enter fuel capacity (gallons) [default 1000]: ") or 1000)
+fuel_consumption_rate = float(input("Enter fuel consumption rate (gallons/hour) [default 50]: ") or 50)
+true_air_speed = float(input("Enter true air speed (knots) [default 150]: ") or 150)
+payload = float(input("Enter payload (pounds) [default 5000]: ") or 5000)
+fuel_weight = float(input("Enter fuel weight (pounds) [default 6000]: ") or 6000)
+
+print("\nEnter two moment values (pound-feet):")
+moment1 = float(input("Moment 1 [default 10000]: ") or 10000)
+moment2 = float(input("Moment 2 [default 2500]: ") or 2500)
+moment_list = [moment1, moment2]
+
+total_weight = float(input("Enter total weight (pounds) [default 1500]: ") or 1500)
+cl = float(input("Enter lift coefficient (Cl) [default 1.5]: ") or 1.5)
+rho = float(input("Enter air density (kg/m^3) [default 1.225]: ") or 1.225)
+v = float(input("Enter velocity (m/s) [default 100]: ") or 100)
+s = float(input("Enter wing area (m^2) [default 20]: ") or 20)
+cd = float(input("Enter drag coefficient (Cd) [default 0.02]: ") or 0.02)
+mass = float(input("Enter mass (kg) [default 5000]: ") or 5000)
+g_input = input("Enter gravitational acceleration (default 9.81): ")
+g = float(g_input) if g_input else 9.81
+thrust = float(input("Enter thrust (N) [default 6000]: ") or 6000)
+drag = float(input("Enter drag (N) [default 5000]: ") or 5000)
+velocity = float(input("Enter initial velocity (m/s) [default 50]: ") or 50)
+acceleration = float(input("Enter acceleration (m/s^2) [default 2]: ") or 2)
+time = float(input("Enter time (s) [default 10]: ") or 10)
 
 
 def pretty_print(range_, endurance, total_weight, cg_position, lift, drag, weight, acceleration, velocity, distance):
