@@ -1,7 +1,6 @@
 # Aircraft Performance Calculator
 
 import matplotlib.pyplot as plt
-
 """
 # --- Pre-defined variable values ---
 fuel_capacity = 1000  # gallons
